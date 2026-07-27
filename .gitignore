@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+*.log
+.agents/logs/*
+!.agents/logs/README.md
+.agents/state/*
+!.agents/state/README.md

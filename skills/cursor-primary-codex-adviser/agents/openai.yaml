@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cursor Primary, Codex Adviser"
+  short_description: "Local GitHub mailbox for Cursor and Codex"
+  default_prompt: "Use $cursor-primary-codex-adviser to install or operate local Cursor–Codex communication."
